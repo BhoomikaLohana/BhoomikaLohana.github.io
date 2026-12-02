@@ -4,27 +4,45 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fusion Strategies for Multimodal CLIP Retrieval — Bhoomika Lohana</title>
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=2" />
   <!-- Prism.js for code syntax highlighting -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/toolbar/prism-toolbar.min.css">
+  <script>try{if(localStorage.getItem("bl-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
 </head>
-<body>
+<body class="post-page">
 
-  <nav class="nav">
-    <div class="nav-inner">
-      <span class="logo" aria-hidden="true"></span>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="/" class="site-title">Bhoomika Lohana</a>
       <ul class="nav-links">
-        <li><a href="/">Home</a></li>
-        <li><a href="/blog.html" class="active">Blog</a></li>
+        <li><a href="/publications.html">Publications</a></li>
+        <li><a href="/projects.html">Projects</a></li>
+        <li><a href="/blog.html" class="active" aria-current="page">Blog</a></li>
+        <li><a href="/cv.html">CV</a></li>
       </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+      </button>
     </div>
-  </nav>
+  </header>
 
-  <main class="post-main">
+  <div class="page">
+    <aside class="sidebar">
+      <img class="avatar" src="/images/profile.jpg" alt="Bhoomika Lohana" width="168" height="168">
+      <h2 class="author-name">Bhoomika Lohana</h2>
+      <p class="author-bio">Machine Learning Engineer at 55mV Research Lab. I work on evaluating and fine-tuning large language models and on retrieval, with a background in economics.</p>
+      <ul class="author-links">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Karachi, Pakistan</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg><a href="mailto:bhoomikalohanaa@gmail.com">Email</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg><a href="https://scholar.google.com/citations?user=YnUbWY8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.03c-3.34.73-4.04-1.4-4.04-1.4-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.85 2.84 1.32 3.54 1.01.1-.78.42-1.32.76-1.62-2.66-.3-5.46-1.33-5.46-5.93 0-1.3.47-2.4 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.6 4.6 0 0 1 1.23 3.22c0 4.6-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .31.22.69.84.57A12 12 0 0 0 12 .3"/></svg><a href="https://github.com/BhoomikaLohana" target="_blank" rel="noopener">GitHub</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.04c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.06 2.06 0 0 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77A1.75 1.75 0 0 0 0 1.73v20.53A1.75 1.75 0 0 0 1.77 24h20.45A1.75 1.75 0 0 0 24 22.26V1.73A1.75 1.75 0 0 0 22.22 0z"/></svg><a href="https://www.linkedin.com/in/bhoomikalohana/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </aside>
+
+    <main class="content post-main">
     <article class="post">
 
       <a href="/blog.html" class="post-back">← All posts</a>
@@ -286,25 +304,27 @@ for product in products:
         <a href="/blog.html" class="post-back">← All posts</a>
       </footer>
     </article>
-  </main>
+    </main>
+  </div>
 
   <footer class="site-footer">
-    <ul class="footer-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/blog.html">Blog</a></li>
-    </ul>
-    <p>&copy; <span id="year"></span> Bhoomika Lohana</p>
-    <p class="visit-counter"><span id="visit-count">&hellip;</span> visitors</p>
+    <div class="site-footer-inner">
+      <ul class="footer-follow">
+        <li class="label">Follow</li>
+        <li><a href="https://github.com/BhoomikaLohana" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/bhoomikalohana/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=YnUbWY8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+      </ul>
+      <p>&copy; <span id="year">2026</span> Bhoomika Lohana</p>
+      <p class="visit-counter"><span id="visit-count">&hellip;</span> visitors</p>
+    </div>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
   <!-- Prism.js (syntax highlighting + copy button) -->
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/toolbar/prism-toolbar.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/copy-to-clipboard/prism-copy-to-clipboard.min.js"></script>
-  <script src="/script.js" defer></script>
+  <script src="/script.js?v=2" defer></script>
 </body>
 </html>

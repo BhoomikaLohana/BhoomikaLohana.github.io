@@ -3,210 +3,91 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bhoomi — Personal Website</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Bhoomika Lohana</title>
+  <meta name="description" content="Bhoomika Lohana: machine learning research on LLM evaluation, reasoning and retrieval. Publications, projects, CV and blog.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bhoomika Lohana">
+  <meta property="og:description" content="Machine learning research on LLM evaluation, reasoning and retrieval. Publications, projects, CV and blog.">
+  <meta property="og:image" content="https://bhoomikalohana.github.io/images/profile.jpg">
+  <meta property="og:url" content="https://bhoomikalohana.github.io/">
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script>try{if(localStorage.getItem("bl-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
 </head>
 <body>
 
-  <nav class="nav">
-    <div class="nav-inner">
-      <span class="logo" aria-hidden="true"></span>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="/" class="site-title active" aria-current="page">Bhoomika Lohana</a>
       <ul class="nav-links">
-        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/publications.html">Publications</a></li>
+        <li><a href="/projects.html">Projects</a></li>
         <li><a href="/blog.html">Blog</a></li>
+        <li><a href="/cv.html">CV</a></li>
       </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+      </button>
     </div>
-  </nav>
+  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow">Bhoomika Lohana</p>
-        <h1>Learning, building, and sharing <em>machine learning.</em></h1>
+  <div class="page">
+    <aside class="sidebar">
+      <img class="avatar" src="/images/profile.jpg" alt="Bhoomika Lohana" width="168" height="168">
+      <h2 class="author-name">Bhoomika Lohana</h2>
+      <p class="author-bio">Machine Learning Engineer at 55mV Research Lab. I work on evaluating and fine-tuning large language models and on retrieval, with a background in economics.</p>
+      <ul class="author-links">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-7.1 7-12a7 7 0 0 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Karachi, Pakistan</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg><a href="mailto:bhoomikalohanaa@gmail.com">Email</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></svg><a href="https://scholar.google.com/citations?user=YnUbWY8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.03c-3.34.73-4.04-1.4-4.04-1.4-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.85 2.84 1.32 3.54 1.01.1-.78.42-1.32.76-1.62-2.66-.3-5.46-1.33-5.46-5.93 0-1.3.47-2.4 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.6 4.6 0 0 1 1.23 3.22c0 4.6-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .31.22.69.84.57A12 12 0 0 0 12 .3"/></svg><a href="https://github.com/BhoomikaLohana" target="_blank" rel="noopener">GitHub</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.04c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.06 2.06 0 0 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77A1.75 1.75 0 0 0 0 1.73v20.53A1.75 1.75 0 0 0 1.77 24h20.45A1.75 1.75 0 0 0 24 22.26V1.73A1.75 1.75 0 0 0 22.22 0z"/></svg><a href="https://www.linkedin.com/in/bhoomikalohana/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </aside>
 
-        <section class="simple-section">
-          <h2>About</h2>
-          <p>
-            Hi, I'm Bhoomika Lohana, a Machine Learning Researcher at
-            <strong>55mV Research Lab</strong>.
-          </p>
-          <p>
-            This website is my personal space where I revisit ML concepts
-            I once found difficult (now made simpler), experiment with new
-            ideas, and share my thoughts on the research papers I read.
-          </p>
-        </section>
+    <main class="content">
+      <h1 class="page-title">About me</h1>
 
-        <section class="simple-section">
-          <h2>Find me</h2>
-          <div class="link-buttons">
+      <p>
+        Hi, I'm Bhoomika Lohana, a Machine Learning Engineer at
+        <strong>55mV Research Lab</strong>.
+      </p>
+      <p>
+        This website is my personal space where I revisit ML concepts
+        I once found difficult (now made simpler), experiment with new
+        ideas, and share my thoughts on the research papers I read.
+      </p>
 
-            <a href="https://github.com/BhoomikaLohana" class="link-btn github" target="_blank" rel="noopener noreferrer">
-              <span class="link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.03c-3.34.73-4.04-1.4-4.04-1.4-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.85 2.84 1.32 3.54 1.01.1-.78.42-1.32.76-1.62-2.66-.3-5.46-1.33-5.46-5.93 0-1.3.47-2.4 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.6 4.6 0 0 1 1.23 3.22c0 4.6-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .31.22.69.84.57A12 12 0 0 0 12 .3"/></svg>
-              </span>
-              <span class="link-text">
-                <span class="link-label">GitHub</span>
-                </span>
-              <span class="link-arrow" aria-hidden="true">↗</span>
-            </a>
+      <h2>Research interests</h2>
+      <ul>
+        <li><strong>Evaluating large language models:</strong> benchmark design, error analysis, and how the wording or cultural framing of a task changes model behaviour</li>
+        <li><strong>Reasoning and reinforcement learning for LLMs:</strong> supervised fine-tuning, GRPO and reward design</li>
+        <li><strong>Retrieval-augmented generation and multimodal retrieval:</strong> context construction, embedding fusion, and reliability outside controlled settings</li>
+        <li><strong>Machine learning for economic and social data:</strong> combining time-series econometrics with modern ML</li>
+      </ul>
 
-            <a href="https://www.linkedin.com/in/bhoomikalohana/" class="link-btn linkedin" target="_blank" rel="noopener noreferrer">
-              <span class="link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.04c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.06 2.06 0 0 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77A1.75 1.75 0 0 0 0 1.73v20.53A1.75 1.75 0 0 0 1.77 24h20.45A1.75 1.75 0 0 0 24 22.26V1.73A1.75 1.75 0 0 0 22.22 0z"/></svg>
-              </span>
-              <span class="link-text">
-                <span class="link-label">LinkedIn</span>
-              </span>
-              <span class="link-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a href="mailto:bhoomikalohana70@gmail.com" class="link-btn email">
-              <span class="link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
-              </span>
-              <span class="link-text">
-                <span class="link-label">Email</span>
-              </span>
-              <span class="link-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a href="resume.pdf" class="link-btn resume" target="_blank" rel="noopener noreferrer">
-              <span class="link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
-              </span>
-              <span class="link-text">
-                <span class="link-label">Resume</span>
-              </span>
-              <span class="link-arrow" aria-hidden="true">↗</span>
-            </a>
-
-          </div>
-        </section>
-
-        <section class="simple-section">
-          <h2>Research &amp; artifacts</h2>
-          <div class="research-list">
-
-            <a href="https://arxiv.org/abs/2503.18018" class="research-btn arxiv" target="_blank" rel="noopener noreferrer">
-              <span class="research-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
-              </span>
-              <div class="research-text">
-                <span class="research-label">
-                  Lost in Cultural Translation: Do LLMs Struggle with Math Across Cultural Contexts?
-                </span>
-                <div class="research-meta">
-                  <span class="research-tag">arxiv</span>
-                  <span class="research-venue">arXiv · 2025</span>
-                </div>
-              </div>
-              <span class="research-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a href="https://arxiv.org/abs/2509.25767" class="research-btn arxiv" target="_blank" rel="noopener noreferrer">
-              <span class="research-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
-              </span>
-              <div class="research-text">
-                <span class="research-label">
-                  Galton's Law of Mediocrity: Why Large Language Models Regress to the Mean and Fail at Creativity in Advertising
-                </span>
-                <div class="research-meta">
-                  <span class="research-tag">arxiv</span>
-                  <span class="research-venue">arXiv · 2025</span>
-                </div>
-              </div>
-              <span class="research-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a href="https://ipsearch.ipaustralia.gov.au/patents/2025204710" class="research-btn patent" target="_blank" rel="noopener noreferrer">
-              <span class="research-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-              </span>
-              <div class="research-text">
-                <span class="research-label">Document Search Engine</span>
-                <div class="research-meta">
-                  <span class="research-tag">patent</span>
-                  <span class="research-venue">IP Australia · 2025</span>
-                </div>
-              </div>
-              <span class="research-arrow" aria-hidden="true">↗</span>
-            </a>
-
-            <a href="https://huggingface.co/datasets/abedk/GSM8K-cultural" class="research-btn dataset" target="_blank" rel="noopener noreferrer">
-              <span class="research-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-              </span>
-              <div class="research-text">
-                <span class="research-label">GSM8K-cultural</span>
-                <div class="research-meta">
-                  <span class="research-tag">dataset</span>
-                  <span class="research-venue">Hugging Face · 2025</span>
-                </div>
-              </div>
-              <span class="research-arrow" aria-hidden="true">↗</span>
-            </a>
-
-          </div>
-        </section>
-
-        <section class="simple-section">
-          <h2>Blog <a href="/blog.html" class="section-view-all">View all →</a></h2>
-          <div class="post-list" style="margin-top:0.9rem">
-
-            <a href="/blog/your-rag-didnt-hallucinate.html" class="post-card">
-              <div class="post-card-meta">
-                <time datetime="2026-08-13">August 13, 2026</time>
-              </div>
-              <h2 class="post-card-title">Your RAG Didn't Hallucinate. It Was Handed a Broken Table.</h2>
-              <p class="post-card-excerpt">Retrieval found the right rows. The chunker had already thrown away the header.</p>
-              <span class="post-card-arrow">Read the post →</span>
-            </a>
-
-            <a href="/blog/when-alignment-kills-creativity.html" class="post-card">
-              <div class="post-card-meta">
-                <time datetime="2026-06-01">June 1, 2026</time>
-                <span class="dot">·</span><span>9 min read</span>
-              </div>
-              <h2 class="post-card-title">When Alignment Kills Creativity</h2>
-              <p class="post-card-excerpt">RLHF makes models agreeable, and quietly collapses their creative diversity.</p>
-              <span class="post-card-arrow">Read the post →</span>
-            </a>
-
-            <a href="/blog/knowledge-graphs-rag.html" class="post-card">
-              <div class="post-card-meta">
-                <time datetime="2025-05-28">May 28, 2025</time>
-                <span class="dot">·</span><span>11 min read</span>
-              </div>
-              <h2 class="post-card-title">How I Integrated Knowledge Graphs into RAG for Smarter Retrieval &amp; Generation</h2>
-              <p class="post-card-excerpt">Combining Knowledge Graphs with a RAG pipeline using Neo4j, LangChain, and OpenAI for context-aware retrieval.</p>
-              <span class="post-card-arrow">Read the post →</span>
-            </a>
-
-          </div>
-        </section>
-      </div>
-
-    </section>
-
-  </main>
+      <h2>Latest blog posts <a class="h2-link" href="/blog.html">All posts &rarr;</a></h2>
+      <ul class="recent-posts">
+        <li><time datetime="2026-08-13">Aug 13, 2026</time><a href="/blog/your-rag-didnt-hallucinate.html">Your RAG Didn't Hallucinate. It Was Handed a Broken Table.</a></li>
+        <li><time datetime="2026-06-01">Jun 1, 2026</time><a href="/blog/when-alignment-kills-creativity.html">When Alignment Kills Creativity</a></li>
+        <li><time datetime="2025-05-28">May 28, 2025</time><a href="/blog/knowledge-graphs-rag.html">How I Integrated Knowledge Graphs into RAG for Smarter Retrieval &amp; Generation</a></li>
+      </ul>
+    </main>
+  </div>
 
   <footer class="site-footer">
-    <ul class="footer-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/blog.html">Blog</a></li>
-    </ul>
-    <p>&copy; <span id="year"></span> Bhoomi</p>
-    <p class="visit-counter"><span id="visit-count">&hellip;</span> visitors</p>
+    <div class="site-footer-inner">
+      <ul class="footer-follow">
+        <li class="label">Follow</li>
+        <li><a href="https://github.com/BhoomikaLohana" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/bhoomikalohana/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=YnUbWY8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+      </ul>
+      <p>&copy; <span id="year">2026</span> Bhoomika Lohana</p>
+      <p class="visit-counter"><span id="visit-count">&hellip;</span> visitors</p>
+    </div>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
-  <script src="/script.js" defer></script>
+  <script src="/script.js?v=2" defer></script>
 </body>
 </html>

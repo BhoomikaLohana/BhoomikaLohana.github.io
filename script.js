@@ -1,3 +1,22 @@
+/* Light / dark switch and footer year.
+   The page <head> already applied the saved theme before drawing,
+   so this only wires up the button. */
+(function () {
+  "use strict";
+
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  var btn = document.querySelector(".theme-toggle");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var root = document.documentElement;
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("bl-theme", next); } catch (e) { /* private mode */ }
+  });
+})();
+
 /* Visitor counter + post likes
    Backed by Abacus (https://abacus.jasoncameron.dev) — a free, no-signup
    counter API. CORS-enabled, returns JSON like {"value": 123}. */
