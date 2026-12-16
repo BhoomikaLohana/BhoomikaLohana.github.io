@@ -308,6 +308,64 @@ img { max-width: 100%; }
 }
 .content .entry-links a:hover { color: var(--link); border-color: var(--link); }
 
+/* Publications with a figure (home and publications pages) */
+.pub {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.pub-list > .pub:first-child { padding-top: 0.5rem; }
+.pub-list > .pub:last-child { border-bottom: none; }
+
+.pub-media { margin: 0; }
+.pub-media a { display: block; }
+.pub-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  padding: 6px;
+  background: #ffffff; /* figures are drawn on white, keep it in dark mode too */
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  transition: border-color 0.15s;
+}
+.pub-media a:hover img { border-color: var(--faint); }
+.pub-media figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--faint);
+}
+
+.content .pub-venue {
+  margin: 0 0 0.3rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.content .pub-summary {
+  margin: 0.35rem 0 0.55rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1.1rem;
+  font-size: 0.88rem;
+}
+.content .pub-links a { font-weight: 500; text-decoration: none; }
+.content .pub-links a:hover { text-decoration: underline; }
+.pub-role { color: var(--faint); }
+.pub-body .entry-links { margin-top: 0.1rem; }
+
 /* ─── CV page ──────────────────────────────────────────── */
 .content .cv-download { margin: -0.4rem 0 1.5rem; }
 
@@ -704,6 +762,10 @@ img { max-width: 100%; }
   .masthead-inner { flex-wrap: wrap; row-gap: 0.45rem; padding-bottom: 0.55rem; }
   .theme-toggle { margin-left: auto; }
   .nav-links { order: 3; flex-basis: 100%; gap: 1.35rem; }
+
+  /* Publication figure goes above the text */
+  .pub { grid-template-columns: 1fr; gap: 0.9rem; }
+  .pub-media { max-width: 420px; }
 }
 
 @media (max-width: 520px) {
